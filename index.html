@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>
+        
+    </title>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.1/github-markdown-light.min.css"
+        integrity="sha512-Pmhg2i/F7+5+7SsdoUqKeH7UAZoVMYb1sxGOoJ0jWXAEHP0XV2H4CITyK267eHWp2jpj7rtqWNkmEOw1tNyYpg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/katex.min.css" integrity="sha384-PDbUeNCuE6bOPudPOgFyIUEy3UJawJVwr3XlGO90FIuf5qNIoTLSgOJo/dC2ZXV/" crossorigin="anonymous">
+
+    <!-- The loading of KaTeX is deferred to speed up page rendering -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/katex.min.js" integrity="sha384-VkqWq8xtm5YQk1BBXczQ8/Sx+DlCzF8cuS43bZwmtVXzRFtyLTqTCdP7MKmKo+KN" crossorigin="anonymous"></script>
+
+    <!-- To automatically render math in text elements, include the auto-render extension: -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous"
+        onload="renderMathInElement(document.body, {delimiters: [{ left: '$$',  right: '$$',  display: false }]});"></script>
+    <style>
+        .markdown-body {
+            box-sizing: border-box;
+            min-width: 200px;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 45px;
+        }
+
+        @media (max-width: 767px) {
+            .markdown-body {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <article class="markdown-body">
+        <h1>Justin P. Miller's CV</h1>
+        <ul>
+        <li>Email: <a href="mailto:careers@mail.westfieldlane.com">careers@mail.westfieldlane.com</a></li>
+        <li>Location: Perth, Western Australia</li>
+        <li>GitHub: <a href="https://github.com/westfieldlane">westfieldlane</a></li>
+        </ul>
+        <h1>Profile</h1>
+        <p>Security-minded infrastructure engineer who builds hardened, automated systems for environments where failure is costly. Brings more than eleven years in mission-critical operations at Northrop Grumman (cleared role) and Fugro SpAARC, building a department-wide telemetry analysis engine, a multi-tenant AWS EKS platform and a multi-mission NASA cFS baseline. Outside work, maintains a public NixOS hardening baseline and reverse engineers embedded hardware.</p>
+        <h1>Experience</h1>
+        <h2><strong>Fugro SpAARC</strong>, Systems Engineer, Operations</h2>
+        <p>Oct 2023 – present</p>
+        <ul>
+        <li>
+        <p>Operate spacecraft from a commercial mission operations centre.</p>
+        </li>
+        <li>
+        <p>Designed a multi-mission NASA cFS baseline that gives developers a moving mainline while mission operations keep a stable, version-pinned environment, using tagged forks of cFE, OSAL and standard apps (CF, SCH, SC, TI) as submodules of a mission template, validated in Docker, QEMU and initial target-hardware tests.</p>
+        </li>
+        <li>
+        <p>Laid the foundation for a software-agnostic, multi-tenant AWS EKS platform where third-party mission software runs without redesign, with each tenant's own identity provider mapped to ArgoCD roles.</p>
+        </li>
+        </ul>
+        <h2><strong>Northrop Grumman</strong>, Operations Support Engineer</h2>
+        <p>Jan 2021 – Sept 2023</p>
+        <ul>
+        <li>
+        <p>Served as the tier-2/3 escalation point for compute and software faults across Linux and BSD systems.</p>
+        </li>
+        <li>
+        <p>Gathered full context before every escalation, so small problems were solved faster and tier-3 engineers were brought in at the right time.</p>
+        </li>
+        <li>
+        <p>Sole developer of a telemetry analysis engine adopted across Operations Support, cutting each engineer's daily review time by more than half.</p>
+        </li>
+        <li>
+        <p>Designed the engine so experts write their own rules in MATLAB or Python, with syntax checking and daily limit alerts.</p>
+        </li>
+        <li>
+        <p>Wrote Perl tooling that streamlined signal analysis and manual system checkouts, keeping a human on the loop.</p>
+        </li>
+        <li>
+        <p>Helped the operations support manager lead the team day to day, including incident response and training crew chiefs and future operations support engineers.</p>
+        </li>
+        <li>
+        <p>Wrote procedures that became team standard and reduced operational errors.</p>
+        </li>
+        </ul>
+        <h2><strong>Northrop Grumman</strong>, Senior Systems Controller</h2>
+        <p>May 2017 – Jan 2021</p>
+        <ul>
+        <li>
+        <p>Operated and monitored mission-critical systems and responded to faults.</p>
+        </li>
+        <li>
+        <p>Minimised personnel errors on shift while leading an operations crew, by making sure mandated breaks were taken, scheduling leave to prevent burnout and supporting each operator's professional development.</p>
+        </li>
+        </ul>
+        <h2><strong>Northrop Grumman</strong>, Systems Engineer</h2>
+        <p>Jan 2015 – May 2017</p>
+        <ul>
+        <li>Wrote requirements and contributed to CONOPS and risk assessments for pre-Phase A concept studies.</li>
+        </ul>
+        <h1>Independent Technical Work</h1>
+        <h2><strong>Segmented Home Lab</strong></h2>
+        <p>Personal</p>
+        <p>2024 – present</p>
+        <p>Self-hosted NixOS and OpenBSD network, run to production standards.</p>
+        <ul>
+        <li>
+        <p>Segmented on the Purdue model, with zones and conduits aligned to IEC 62443 principles.</p>
+        </li>
+        <li>
+        <p>Built a minimal OpenBSD bastion as the single authenticated path into the inner zones.</p>
+        </li>
+        <li>
+        <p>Manage a NixOS fleet from pinned inputs, with sops secrets, an internal CA and vulnix scanning.</p>
+        </li>
+        <li>
+        <p>Record design decisions in ADRs; run operations from numbered SOPs.</p>
+        </li>
+        <li>
+        <p>Traced recurring storage-server lockups to a SAS HBA driver by isolating one component at a time.</p>
+        </li>
+        </ul>
+        <h2><strong><a href="https://github.com/westfieldlane/nixos-base">nixos-base</a></strong></h2>
+        <p>Open source</p>
+        <p>2026 – present</p>
+        <p>Public, versioned NixOS hardening baseline (v2.x, 100+ commits).</p>
+        <ul>
+        <li>
+        <p>Hardens nearly 40 services with AppArmor, auditd, fail2ban, ClamAV, vulnix and systemd sandboxing.</p>
+        </li>
+        <li>
+        <p>Keeps organisation-specific data in a private overlay, so anyone can adopt the baseline.</p>
+        </li>
+        </ul>
+        <h2><strong><a href="https://github.com/westfieldlane/xoa-nix">xoa-nix</a></strong></h2>
+        <p>Open source</p>
+        <p>Jul 2026</p>
+        <p>MIT-licensed NixOS module for Xen Orchestra.</p>
+        <ul>
+        <li>Turns a NixOS Xen guest into a Xen Orchestra appliance running in a rootless Podman container.</li>
+        </ul>
+        <h2><strong>Hardware and Firmware Reverse Engineering</strong></h2>
+        <p>Personal</p>
+        <p>2025 – present</p>
+        <ul>
+        <li>
+        <p>Gained UART access to Broadcom BCM63xx routers, extracted firmware and traced password handling in radare2.</p>
+        </li>
+        <li>
+        <p>Mapped an 8-bit MCU board by continuity, captured boot UART with a logic analyser and probed its EEPROM via FT232H.</p>
+        </li>
+        <li>
+        <p>Learning VHDL by building a UART for an FPGA, with simulation testbenches.</p>
+        </li>
+        </ul>
+        <h1>Education</h1>
+        <h2><strong>Embry-Riddle Aeronautical University</strong>, Systems Engineering</h2>
+        <p><strong>MSE</strong></p>
+        <p>Graduated 2018</p>
+        <h2><strong>Embry-Riddle Aeronautical University</strong>, Aerospace Engineering</h2>
+        <p><strong>BS</strong></p>
+        <p>Graduated 2014</p>
+        <h1>Security Credentials</h1>
+        <ul>
+        <li>
+        <p>Formerly held a United States security clearance</p>
+        </li>
+        <li>
+        <p>Australian and United States citizen</p>
+        </li>
+        </ul>
+        <h1>Skills</h1>
+        <p>NASA cFS · Docker · QEMU · Git · NixOS · OpenBSD · Linux · TrueNAS · AWS EKS · Kubernetes · ArgoCD · pfSense · pf · WireGuard · PKI · sops · AppArmor · auditd · vulnix · Nix · Perl · Bash · MATLAB · Python · C · Zig · radare2 · UART/SPI · logic analysers · VHDL</p>
+    </article>
+</body>
+
+</html>
